@@ -8,7 +8,7 @@ Battle Style: Earth Style Ninjutsu & Taijutsu
 2. Reliable and as stubborn as a rock.
 3. Quite different to how he looks, is actually a teenager.
 ![online naruto games](https://scontent-lga3-1.xx.fbcdn.net/t31.0-8/13938204_1790658124508292_6982675040714712791_o.jpg)
-Earth Element Talents no [naruto games](http://naruto.oasgames.com/en/)
+Earth Element Talents no [Naruto Games](http://naruto.oasgames.com/en/)
 Earth Element Talents (Crimson Fist) can be divided into 3 groups: mystery skills, standard skills, and passive skills.
 Earth Style - Stone Fist Jutsu 
 Cause ninjutsu damage with [Ignition] to 2 enemy bodies. (Enemy in [Ignition] state continuously receives damage; healing ineffective) 
@@ -24,7 +24,7 @@ Earth Style - Petrifying Jutsu
 Apply a   shield based on your own resistance on the 2 units with the least life on your team. 
 ![naruto games](https://scontent-lga3-1.xx.fbcdn.net/t31.0-8/13925951_1791693654404739_4081932892280906920_o.jpg)
 
-The final showdown between the ninjas. Who is the best? The one most popular of [online naruto games](http://naruto.oasgames.com/en/) is now live. Enter the game now and build your own ultimate ninja! Fight to stand on the summit in the world of the ninjas!
+The final showdown between the ninjas. Who is the best? The one most popular of [Online Naruto Games](http://naruto.oasgames.com/en/) is now live. Enter the game now and build your own ultimate ninja! Fight to stand on the summit in the world of the ninjas!
 
 Earth Style - Sphere of Graves
 [Chase and attack repelled] enemy and cause [knockdown]. 
