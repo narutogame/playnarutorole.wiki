@@ -1,4 +1,4 @@
-In this “Ninja Recruitment” event, we can acquire 2 kinds of ninja fragments: one for Pain’s Gakido and another for Wind Blade Asuma. For the time being, let’s not consider the difficulty of acquiring the ninjas yet. Right now, let’s first focus on analyzing the two ninjas. In this article, we’ll look at Gakido and then we’ll look at Wind Blade Asuma in a different article from [game mmorpg online](http://naruto.oasgames.com/en/) website.
+In this “Ninja Recruitment” event, we can acquire 2 kinds of ninja fragments: one for Pain’s Gakido and another for Wind Blade Asuma. For the time being, let’s not consider the difficulty of acquiring the ninjas yet. Right now, let’s first focus on analyzing the two ninjas. In this article, we’ll look at Gakido and then we’ll look at Wind Blade Asuma in a different article from [**game mmorpg online**](http://naruto.oasgames.com/en/) website.
 ![game mmorpg online](https://67.media.tumblr.com/d3a2378b4f5ede601ba4ec48d15781f9/tumblr_ocvgcrR0g01vbdsgzo1_1280.jpg)
 
 Let’s first look at Gakido’s skills.
@@ -24,7 +24,7 @@ Then, counting the mystery skill, you achieve the effect of cancelling two layer
 Gakido can be considered a very powerful auxiliary ninja, as he can counter against various explosive type lineups. For example, he’s a nice choice against Shurado + Konan. Let Gakido apply mystery skill upon entering the field and add tags for your ninjas. Then coordinate with Konan to cause explosive damage. But if you have Gakido on your side, wait until the Animal Path water sprays to apply your Gakido’s mystery skill and to clear all tags. Then you’ll defeat Konan’s output immediately.
 
 Gakido is without a doubt the most useful of all the Pains. It doesn’t matter which lineup on [mmorpg game](http://naruto.oasgames.com/en/), he is applicable!
-![mmorpg game](https://66.media.tumblr.com/0d1e3aad598a7282b59830faafd77895/tumblr_ocvgdtt0TY1vbdsgzo1_1280.jpg)
+![**mmorpg game**](https://66.media.tumblr.com/0d1e3aad598a7282b59830faafd77895/tumblr_ocvgdtt0TY1vbdsgzo1_1280.jpg)
 
 Now, we’ll introduce a fairly high-end Midnight Blade lineup: Midnight Blade + Gakido + Shurado + Jigokudo. Midnight Blade applies Chidori Blade and causes paralysis, Shurado interrupts, Jigokudo adds life and resurrects, and Gakido cancels buffs and applies shields. This fulfillspractically every aspect an excellent lineup should have. Moreover, the position is mid-lower range, which prevents Midnight Blade being taken away in a combo, so that he can cause paralysis in round 2.
 
