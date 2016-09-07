@@ -1,7 +1,8 @@
 Lineup 1:
 
 Lineup Analysis
-This is a kind of defense lineup. Three units carry blades, and they all benefit from Midnight Blade’s Root of Warrior passive skill. Anbu’s Hidden Rain Special Assault guarantees cruising power while Neji attracts fire. Just keep Neji alive until Round 2. This lineup is most suitable mid [Naruto Games](http://naruto.oasgames.com/en/).
+This is a kind of defense lineup. Three units carry blades, and they all benefit from Midnight Blade’s Root of Warrior passive skill. Anbu’s Hidden Rain Special Assault guarantees cruising power while Neji attracts fire. Just keep Neji alive until Round 2. This lineup is most suitable mid [**Naruto Games**](http://naruto.oasgames.com/en/).
+
 ![naruto games](https://lh3.googleusercontent.com/-vGR-mbktBKE/V8_yYwkQ6MI/AAAAAAAAA7M/YaXWYFgofjQdw_oZiKE63n6VnL1f1s21QCJoC/w530-h323-p/online-naruto-game.jpg)
 
 Round 1: Sasuke won’t get controlled because of Midnight Blade’s Root of Warrior effect. Just make sure you put up the barrier in a timely manner. Meanwhile, the damage from your standard attack in the first round will get absorbed by the other side’s front row Neji.
