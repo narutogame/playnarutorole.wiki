@@ -6,8 +6,9 @@ We all came a long way with Naruto!
 Share your favorite picture of Naruto!
 When do you think Naruto looks his best?
 Reply on this post with an Image and follow below instructions to win!
---Model--
+
 ![naruto online](https://lh3.googleusercontent.com/-pyQ9exJCpRDXPXP794f_fSTVHkeoKcwjNT8xjZBIyhmfvpnsqwtaRAiDGt_yTOWGU4B3T4KXg=w1920-h1080-no)
+
 Server:
 Character:
 I think Naruto looks best when:
